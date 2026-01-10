@@ -48,6 +48,8 @@ BSP_ROGUE_DRIVER_PROVIDER:bsp-ti-7_3 = "ti-img-rogue-driver"
 BSP_ROGUE_DRIVER_VERSION:bsp-ti-7_3 = "26%"
 BSP_MESA_PVR_VERSION:bsp-ti-7_3 = "25%"
 
+BSP_TI_K3_TFA_MOVE:bsp-ti-7_3 = "1"
+
 # ==========
 # ti-6_18
 # TI staging kernel 6.18, u-boot 2026.01
@@ -62,6 +64,8 @@ BSP_SGX_DRIVER_VERSION:bsp-ti-6_18 = "1.17%"
 BSP_ROGUE_DRIVER_PROVIDER:bsp-ti-6_18 = "ti-img-rogue-driver"
 BSP_ROGUE_DRIVER_VERSION:bsp-ti-6_18 = "26%"
 BSP_MESA_PVR_VERSION:bsp-ti-6_18 = "25%"
+
+BSP_TI_K3_TFA_MOVE:bsp-ti-6_18 = "1"
 
 # ==========
 # ti-6_12
@@ -111,6 +115,8 @@ BSP_SGX_DRIVER_VERSION ?= ""
 BSP_ROGUE_DRIVER_PROVIDER ?= ""
 BSP_ROGUE_DRIVER_VERSION ?= ""
 BSP_MESA_PVR_VERSION ?= ""
+
+BSP_TI_K3_TFA_MOVE ?= ""
 
 # ==========
 # global preferences
