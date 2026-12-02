@@ -445,3 +445,13 @@ TOOLCHAIN = "gcc"
 
 TI_SIGN_WITH_ECDSA_KEY ?= "SIGNING_KEY=${THISDIR}/files/custMpk_ecdsa.key"
 TI_SIGN_WITH_ECDSA_KEY:bsp-ti-6_12 = "KEY_PATH=${THISDIR}/files/custMpk_ecdsa.key"
+
+oe_runmake_call() {
+    base_cmd=$(cat <<-'BASE_CMD'
+    ${MAKE} ${EXTRA_OEMAKE}
+BASE_CMD
+)
+    cmd=$(printf "%s %s" "$base_cmd" "$*")
+    bbnote "$cmd"
+    eval "$cmd"
+}
