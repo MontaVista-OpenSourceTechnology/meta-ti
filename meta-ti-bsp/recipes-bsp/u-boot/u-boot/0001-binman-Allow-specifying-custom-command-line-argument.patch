@@ -1,0 +1,34 @@
+From 55b3746aa9a250e7c80e9db206dc49bf9d0d4796 Mon Sep 17 00:00:00 2001
+From: Ryan Eatmon <reatmon@ti.com>
+Date: Mon, 23 Nov 2026 09:35:06 -0600
+Subject: [PATCH] binman: Allow specifying custom command line arguments
+
+Introduce BINMAN_EXTRA_ARGS that can be used to pass custom arguments to
+binman through the Makefile.  There is a need to allow for custom
+arguments in some situations and we do not want to add individual support
+for all those one off options in the Makefile.  BINMAN_EXTRA_ARGS allows
+for a board/company to add these options and tell their users in the
+documentation how to specify the custom options.
+
+Signed-off-by: Ryan Eatmon <reatmon@ti.com>
+
+Upstream-Status: Pending
+---
+ Makefile | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/Makefile b/Makefile
+index bba95a3aaad..18bba788973 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1643,6 +1643,7 @@ cmd_binman = $(srctree)/tools/binman/binman $(if $(BINMAN_DEBUG),-D) \
+ 		-a pre-load-key-path=${PRE_LOAD_KEY_PATH} \
+ 		-a of-spl-remove-props=$(CONFIG_OF_SPL_REMOVE_PROPS) \
+ 		-a signing-key-path=${SIGNING_KEY} \
++		$(BINMAN_EXTRA_ARGS) \
+ 		$(BINMAN_$(@F))
+ 
+ OBJCOPYFLAGS_u-boot.ldr.hex := -I binary -O ihex
+-- 
+2.43.0
+
