@@ -444,6 +444,7 @@ do_install:append() {
 TOOLCHAIN = "gcc"
 
 TI_SIGN_WITH_ECDSA_KEY ?= "SIGNING_KEY=${THISDIR}/files/custMpk_ecdsa.key"
+TI_SIGN_WITH_ECDSA_KEY:bsp-ti-6_18 = "BINMAN_EXTRA_ARGS=\"-a signing-key-path=${THISDIR}/files/custMpk_ecdsa.key\""
 TI_SIGN_WITH_ECDSA_KEY:bsp-ti-6_12 = "KEY_PATH=${THISDIR}/files/custMpk_ecdsa.key"
 
 oe_runmake_call() {
