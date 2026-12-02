@@ -10,3 +10,5 @@ SRCREV_uboot = "17e4757f59260e07e3af17387a5dc0fca3ca05df"
 # removed from OpenSSL 4.  Upstream u-boot has been fixed but we can enable
 # the stub engine API in OpenSSL until this recipe is removed.
 BUILD_CFLAGS += "-DOPENSSL_ENGINE_STUBS"
+
+SRC_URI += "file://0001-binman-Allow-specifying-custom-command-line-argument.patch"
