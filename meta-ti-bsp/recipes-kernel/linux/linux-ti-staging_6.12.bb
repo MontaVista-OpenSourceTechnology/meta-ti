@@ -22,7 +22,7 @@ S = "${WORKDIR}/git"
 
 BRANCH ?= "ti-linux-6.12.y"
 
-SRCREV ?= "14023e509923ad141453ba75bbe081aa9a7b8915"
+SRCREV ?= "3b9723cb0d3afb4f8f3c3c78f27bffaa2f70329a"
 PV = "6.12.57+git"
 
 # Special configuration for remoteproc/rpmsg IPC modules
