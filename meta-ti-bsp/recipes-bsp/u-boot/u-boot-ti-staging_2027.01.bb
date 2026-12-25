@@ -6,4 +6,4 @@ PR = "r0"
 
 BRANCH = "ti-u-boot-2027.01"
 
-SRCREV_uboot = "ee1b3477e3af6af1ae9b8f98bc84d2cc6f32a3a6"
+SRCREV_uboot = "ddb50d58ee013903c11cb9a8f066cfe0b845b842"
